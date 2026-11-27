@@ -3,7 +3,6 @@
 ## Structure
 
 ```
-docs/                   Assignment brief and material from the teacher
 contributions/          Each person's drafts and handovers (folder per person, e.g. person1_joao_problem_framing/)
 notebooks/              Task2_Data_Understanding_Preparation.ipynb (Olena, Samuel), Task3_Predictive_Modelling.ipynb (Joao, Nuno, Pedro)
 src/                    Reusable Python code (data loading, features, models)
